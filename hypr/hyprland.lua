@@ -244,6 +244,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd(browser .. " --private-window"))
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("spotify"))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle
 hl.bind(mainMod .. " + M", hl.dsp.window.fullscreen({ mode = 1 })) -- toggle window fullscreen aka monocle
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
