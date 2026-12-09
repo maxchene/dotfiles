@@ -13,6 +13,6 @@ hl.monitor({
 })
  
 hl.monitor({
-    output = "eDP-1",
+    output = "desc:BOE NE160QDM-NZM",
     disabled = true
 })
